@@ -7,7 +7,7 @@ def load(mode):
 
 st.title("On-device document assistant")
 st.caption("Runs on this laptop. Your document and questions stay here.")
-mode = st.sidebar.selectbox("Retrieval", ["hybrid", "bm25"])
+mode = st.sidebar.selectbox("Retrieval", ["bm25", "hybrid"])
 q = st.text_input("Ask a question about the document")
 if q:
     answer, hits, secs = load(mode).ask(q)
