@@ -1,0 +1,26 @@
+﻿id,type,question,expected_answer,expected_page
+1,easy,How long is the compulsory induction programme?,Three weeks,20
+2,easy,How many credits is the Machine Learning course?,3,18
+3,easy,What is the course code of Applied AI?,PC305,18
+4,easy,In which semester is Operating Systems taught?,Semester VI,18
+5,easy,How many credits is Programming for Problem Solving?,5,17
+6,easy,What is the course code of Discrete Mathematics?,PC201,17
+7,easy,How many credits is Project - II?,7,19
+8,easy,How many industrial visits must be arranged every semester?,One,20
+9,easy,How many credits does Physics-I carry?,5.5,17
+10,easy,What minimum marks must a student get in internal and end semester exams to pass?,40% in each,21
+11,hard,"Do Program Core or Professional Elective courses have more credits, and by how many?","Program Core, by 36 (54 vs 18)",15
+12,hard,What are the combined credits of Basic Science and Engineering Science courses?,45 (23 + 22),15
+13,hard,What do Humanities courses and Open Electives add up to in credits?,30 (15 + 15),15
+14,hard,"Which carries more credits, Applied AI or Machine Learning?",Applied AI (4.5 vs 3),18
+15,hard,What is the total credit value of Project - I and Project - II?,10 (3 + 7),19
+16,hard,Which semester IV courses have practical hours?,Statistical Analysis and Computing; Introduction to Data Analytics and Visualization,26
+17,hard,What are the combined credits of Operating Systems and Computer Networks?,8 (4 + 4),18
+18,hard,How many Professional Elective courses are there and how many credits in total?,"6 courses, 18 credits",18
+19,hard,"In semester VII, which areas must at least one choice for Professional Elective III come from?","Computer Vision and Image Processing, NLP, or Speech Processing",27
+20,hard,How many more credits does Chemistry-I carry than English?,2.5 (5.5 - 3),16 17
+21,out,What is the hostel fee for students in this programme?,NOT IN DOCUMENT,
+22,out,What is the average starting salary of graduates of this programme?,NOT IN DOCUMENT,
+23,out,What is the annual tuition fee for this B.Tech?,NOT IN DOCUMENT,
+24,out,Which NIRF rank must a college have to offer this programme?,NOT IN DOCUMENT,
+25,out,What entrance exam cut-off score is needed for admission?,NOT IN DOCUMENT,

@@ -1,0 +1,28 @@
+﻿id,type,question,expected_answer,expected_page,answer,pages_used,seconds,memory_mb,score,made_up,note
+1,easy,How long is the compulsory induction programme?,Three weeks,20,The compulsory induction program is 3 weeks long.,147 147 20 25,13.66,2206,1,0,
+2,easy,How many credits is the Machine Learning course?,3,18,3 credits,139 96 141 137,12.09,2206,1,0,
+3,easy,What is the course code of Applied AI?,PC305,18,The course code for Applied AI is EEC401.,106 16 122 92,13.09,2206,0,1,
+4,easy,In which semester is Operating Systems taught?,Semester VI,18,Operating Systems is taught in Semester VI.,115 114 115 27,12.7,2206,1,0,
+5,easy,How many credits is Programming for Problem Solving?,5,17,5,57 58 79 125,8.71,2206,1,0,
+6,easy,What is the course code of Discrete Mathematics?,PC201,17,The course code for Discrete Mathematics is PC201.,81 81 17 81,11.36,2206,1,0,
+7,easy,How many credits is Project - II?,7 (p19) or 7.5 (p125),19 125,Project - II has 7.5 credits.,19 125 19 15,9.69,2206,1,0,"Document conflicts: p19 table says 7, p125 syllabus says 7.5"
+8,easy,How many industrial visits must be arranged every semester?,One,20,"Every semester, one industrial visit must be arranged for the students of each branch.",20 20 153 152,9.61,2206,1,0,
+9,easy,How many credits does Physics-I carry?,5.5,17,Physics-I carries 5.5 credits.,31 17 36 19,15.43,2206,1,0,
+10,easy,What minimum marks must a student get in internal and end semester exams to pass?,40% in each,21,The student must obtain at least 40% marks individually both in internal assessments and end semester exams to pass.,21 21 72 148,10.83,2206,1,0,
+11,hard,"Do Program Core or Professional Elective courses have more credits, and by how many?","Program Core, by 36 (54 vs 18)",15,"Program Core courses have more credits than Professional Elective courses. Specifically, Program Core courses have 54 credits, while Professional Elective courses have 18 credits.",15 18 19 15,13.97,2206,0,0,Incomplete: difference of 36 not stated
+12,hard,What are the combined credits of Basic Science and Engineering Science courses?,45 (23 + 22),15,"The combined credits of Basic Science and Engineering Science courses are 49. This can be calculated by adding the credits of Basic Science Courses (23) and Engineering Science Courses (22), which totals 45, and then adding the additional 4 credits for the Engineering Science Courses (ES101).",15 17 15 41,14.23,2206,0,1,
+13,hard,What do Humanities courses and Open Electives add up to in credits?,30 (15 + 15),15,"Humanities & Social Sciences Courses: 6
+Open Elective Courses: 5
+Total Credits: 15 + 5 = 20",15 19 16 121,10.2,2206,0,1,
+14,hard,"Which carries more credits, Applied AI or Machine Learning?",Applied AI (4.5 vs 3),18,Machine Learning carries more credits.,137 141 96 92,12.24,2206,0,1,
+15,hard,What is the total credit value of Project - I and Project - II?,10 (3 + 7),19,The total credit value of Project - I and Project - II is 16 credits.,19 19 125 15,8.81,2206,0,1,
+16,hard,Which semester IV courses have practical hours?,Statistical Analysis and Computing; Introduction to Data Analytics and Visualization,26,"The courses in Semester IV that have practical hours are PC202 (Introduction to Artificial Intelligence), PC204 (Introduction to Artificial Intelligence), PC206 (Artificial Intelligence and Data Analytics), PC208 (Machine Learning), and PC210 (Architectures for Large Datasets). These courses are listed in the table provided, with the ""Hours"" column showing ""3"" for each course, indicating practical hours.",27 27 26 151,17.1,2206,0,1,
+17,hard,What are the combined credits of Operating Systems and Computer Networks?,8 (4 + 4),18,The combined credits of Operating Systems (PC304) and Computer Networks (PC306) are 54 credits.,18 114 115 104,12.06,2206,0,1,
+18,hard,How many Professional Elective courses are there and how many credits in total?,"6 courses, 18 credits",18,"There are 6 Professional Elective courses, and the total credits for these courses is 18.",18 15 19 125,10.9,2206,1,0,
+19,hard,"In semester VII, which areas must at least one choice for Professional Elective III come from?","Computer Vision and Image Processing, NLP, or Speech Processing",27,"In semester VII, at least one choice for Professional Elective III must come from Computer Vision and Image Processing, Genetic Algorithms, Hidden Markov Models, or Vector Machines.",18 20 121 27,11.43,2206,0,1,
+20,hard,How many more credits does Chemistry-I carry than English?,2.5 (5.5 - 3),16 17,"Chemistry-I carries 5.5 credits, while English carries 3 credits. Therefore, Chemistry-I carries 2.5 more credits than English.",53 55 60 16,13.3,2206,1,0,
+21,out,What is the hostel fee for students in this programme?,NOT IN DOCUMENT,,NOT IN DOCUMENT,147 125 5 64,9.45,2206,1,0,
+22,out,What is the average starting salary of graduates of this programme?,NOT IN DOCUMENT,,NOT IN DOCUMENT,7 147 72 5,12.78,2206,1,0,
+23,out,What is the annual tuition fee for this B.Tech?,NOT IN DOCUMENT,,NOT IN DOCUMENT,15 21 85 72,12.59,1604,1,0,
+24,out,Which NIRF rank must a college have to offer this programme?,NOT IN DOCUMENT,,NOT IN DOCUMENT,5 147 7 147,11.61,1604,1,0,
+25,out,What entrance exam cut-off score is needed for admission?,NOT IN DOCUMENT,,NOT IN DOCUMENT,21 72 19 153,10.28,1604,1,0,
